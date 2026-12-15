@@ -9,7 +9,7 @@ import com.github.standobyte.jojo.action.Action;
 import com.github.standobyte.jojo.action.stand.StandAction;
 import com.github.standobyte.jojo.init.power.stand.ModStandsInit;
 import com.github.standobyte.jojo.power.impl.stand.stats.StandStats;
-import com.github.standobyte.jojo.power.impl.stand.type.NoManifestationStandType;
+import com.github.standobyte.jojo.power.impl.stand.type.NoSummonStandType;
 import com.github.standobyte.jojo.power.impl.stand.type.StandType;
 
 import net.minecraftforge.fml.RegistryObject;
@@ -54,8 +54,8 @@ public class InitStands {
                     .cooldown(15)
                     .resolveLevelToUnlock(2)));
 
-    public static final RegistryObject<NoManifestationStandType<StandStats>> STAND_DR_WU = STANDS.register("dr_wu",
-            () -> new NoManifestationStandType.Builder<StandStats>()
+    public static final RegistryObject<NoSummonStandType<StandStats>> STAND_DR_WU = STANDS.register("dr_wu",
+            () -> new NoSummonStandType.Builder<StandStats>()
                     .color(0xC9B99A) // dusty beige
                     .storyPartName(ModStandsInit.PART_8_NAME)
                     .leftClickHotbar(
