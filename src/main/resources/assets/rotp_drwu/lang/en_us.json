@@ -1,0 +1,14 @@
+{
+  "stand.rotp_drwu.dr_wu": "Doctor Wu",
+
+  "action.rotp_drwu.dr_wu_particle_form": "Gravel Transformation / Reform",
+  "action.rotp_drwu.dr_wu_dust_cloud": "Gravel Cloud",
+  "action.rotp_drwu.dr_wu_possess": "Bone Possession",
+  "action.rotp_drwu.dr_wu_mob_attack": "Controlled Strike",
+
+  "rotp_drwu.message.cant_possess": "You need to target a mob you can possess",
+  "rotp_drwu.message.already_riding": "You can't do that while riding something",
+  "rotp_drwu.message.too_far": "Too far away to get inside",
+  "rotp_drwu.message.not_possessing": "You aren't possessing a mob",
+  "rotp_drwu.message.no_room": "No room to reform here"
+}
